@@ -1,0 +1,596 @@
+{
+ "fps": 30,
+ "duration": 449.15,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 0.5,
+   "text": "ABLE ARCHER 83",
+   "cps": 16,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 8.074,
+   "text": "FINGERS ON REAL WARHEADS",
+   "cps": 16,
+   "ding": true
+  },
+  "r3": {
+   "kind": "roll",
+   "t": 15.256,
+   "t2": 16.056,
+   "from": 1900,
+   "to": 1983
+  },
+  "t4": {
+   "kind": "type",
+   "t": 18.22,
+   "text": "RONALD REAGAN  /  PRESIDENT",
+   "cps": 16,
+   "ding": true
+  },
+  "t5": {
+   "kind": "type",
+   "t": 26.29,
+   "text": "DÉTENTE OVER",
+   "cps": 16,
+   "ding": true
+  },
+  "t6": {
+   "kind": "type",
+   "t": 30.0,
+   "text": "LEONID BREZHNEV  /  GENERAL SECRETARY",
+   "cps": 16,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 40.68,
+   "text": "THE  ' EVIL EMPIRE '  SPEECH",
+   "cps": 16,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 41.18,
+   "text": "STAR WARS  /  S D I",
+   "cps": 16,
+   "ding": true
+  },
+  "t9": {
+   "kind": "type",
+   "t": 52.81,
+   "text": "STRENGTH TO WASHINGTON",
+   "cps": 16,
+   "ding": true
+  },
+  "t10": {
+   "kind": "type",
+   "t": 53.31,
+   "text": "THREAT TO MOSCOW",
+   "cps": 16,
+   "ding": true
+  },
+  "t11": {
+   "kind": "type",
+   "t": 66.82,
+   "text": "PERSHING II  /  4-6 MIN TO MOSCOW",
+   "cps": 16,
+   "ding": true
+  },
+  "k12": {
+   "kind": "hit",
+   "t": 68.44,
+   "dur": 0.4
+  },
+  "t13": {
+   "kind": "type",
+   "t": 81.92,
+   "text": "THE KGB",
+   "cps": 16,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 85.15,
+   "text": "OPERATION  RYAN",
+   "cps": 16,
+   "ding": true
+  },
+  "t15": {
+   "kind": "type",
+   "t": 86.981,
+   "text": "YURI ANDROPOV  /  KGB CHAIRMAN",
+   "cps": 16,
+   "ding": true
+  },
+  "t16": {
+   "kind": "type",
+   "t": 93.701,
+   "text": "NUCLEAR MISSILE ATTACK",
+   "cps": 16,
+   "ding": true
+  },
+  "k17": {
+   "kind": "hit",
+   "t": 99.834,
+   "dur": 0.4
+  },
+  "k18": {
+   "kind": "hit",
+   "t": 100.334,
+   "dur": 0.4
+  },
+  "k19": {
+   "kind": "hit",
+   "t": 100.834,
+   "dur": 0.4
+  },
+  "t20": {
+   "kind": "type",
+   "t": 110.21,
+   "text": "LIGHTS IN THE WINDOWS",
+   "cps": 16,
+   "ding": true
+  },
+  "t21": {
+   "kind": "type",
+   "t": 110.71,
+   "text": "THE PRICE OF BLOOD",
+   "cps": 16,
+   "ding": true
+  },
+  "t22": {
+   "kind": "type",
+   "t": 111.21,
+   "text": "OFFICIALS'  ROUTINES",
+   "cps": 16,
+   "ding": true
+  },
+  "t23": {
+   "kind": "type",
+   "t": 126.329,
+   "text": "7 URGENT TASKS",
+   "cps": 16,
+   "ding": true
+  },
+  "t24": {
+   "kind": "type",
+   "t": 126.829,
+   "text": "13 MORE TO WATCH",
+   "cps": 16,
+   "ding": true
+  },
+  "t25": {
+   "kind": "type",
+   "t": 135.55,
+   "text": "OLEG GORDIEVSKY  /  DOUBLE AGENT",
+   "cps": 16,
+   "ding": true
+  },
+  "t26": {
+   "kind": "type",
+   "t": 139.078,
+   "text": "SPY FOR BRITAIN",
+   "cps": 16,
+   "ding": true
+  },
+  "t27": {
+   "kind": "type",
+   "t": 139.578,
+   "text": "DOUBLE AGENT",
+   "cps": 16,
+   "ding": true
+  },
+  "t28": {
+   "kind": "type",
+   "t": 152.24,
+   "text": "EVEN THE MACHINE FED THE FEAR",
+   "cps": 16,
+   "ding": true
+  },
+  "t29": {
+   "kind": "type",
+   "t": 155.597,
+   "text": "40,000 FACTORS",
+   "cps": 16,
+   "ding": true
+  },
+  "t30": {
+   "kind": "type",
+   "t": 166.57,
+   "text": "AUTUMN FORGE 83",
+   "cps": 16,
+   "ding": true
+  },
+  "t31": {
+   "kind": "type",
+   "t": 178.733,
+   "text": "16,000 TROOPS AIRLIFTED",
+   "cps": 16,
+   "ding": true
+  },
+  "t32": {
+   "kind": "type",
+   "t": 184.24,
+   "text": "ABLE ARCHER",
+   "cps": 16,
+   "ding": true
+  },
+  "t33": {
+   "kind": "type",
+   "t": 184.74,
+   "text": "COMMAND POST EXERCISE",
+   "cps": 16,
+   "ding": true
+  },
+  "t34": {
+   "kind": "type",
+   "t": 198.555,
+   "text": "HOW A WAR GOES NUCLEAR",
+   "cps": 16,
+   "ding": true
+  },
+  "t35": {
+   "kind": "type",
+   "t": 200.73,
+   "text": "NUCLEAR WARHEAD HANDLING DRILL",
+   "cps": 16,
+   "ding": true
+  },
+  "t36": {
+   "kind": "type",
+   "t": 206.728,
+   "text": "NORMAL READINESS",
+   "cps": 16,
+   "ding": true
+  },
+  "t37": {
+   "kind": "type",
+   "t": 207.228,
+   "text": "EVERY ALERT PHASE",
+   "cps": 16,
+   "ding": true
+  },
+  "t38": {
+   "kind": "type",
+   "t": 207.728,
+   "text": "TO GENERAL ALERT",
+   "cps": 16,
+   "ding": true
+  },
+  "t39": {
+   "kind": "type",
+   "t": 220.698,
+   "text": "DUMMY WARHEADS LOADED",
+   "cps": 16,
+   "ding": true
+  },
+  "t40": {
+   "kind": "type",
+   "t": 235.898,
+   "text": "KAL 007  /  269 DEAD",
+   "cps": 16,
+   "ding": true
+  },
+  "t41": {
+   "kind": "type",
+   "t": 248.09,
+   "text": "STANISLAV PETROV",
+   "cps": 16,
+   "ding": true
+  },
+  "t42": {
+   "kind": "type",
+   "t": 256.42,
+   "text": "IT BECAME CERTAIN",
+   "cps": 16,
+   "ding": true
+  },
+  "t43": {
+   "kind": "type",
+   "t": 261.83,
+   "text": "2 NOVEMBER 1983",
+   "cps": 16,
+   "ding": true
+  },
+  "t44": {
+   "kind": "type",
+   "t": 270.251,
+   "text": "DAY 7  -  NUCLEAR RELEASE",
+   "cps": 16,
+   "ding": true
+  },
+  "t45": {
+   "kind": "type",
+   "t": 273.253,
+   "text": "REAL-WAR MESSAGES",
+   "cps": 16,
+   "ding": true
+  },
+  "t46": {
+   "kind": "type",
+   "t": 284.795,
+   "text": "FIRST STRIKE?",
+   "cps": 16,
+   "ding": true
+  },
+  "k47": {
+   "kind": "hit",
+   "t": 292.39,
+   "dur": 0.4
+  },
+  "k48": {
+   "kind": "hit",
+   "t": 292.89,
+   "dur": 0.4
+  },
+  "t49": {
+   "kind": "type",
+   "t": 294.01,
+   "text": "READIED ON THE AIRCRAFT",
+   "cps": 16,
+   "ding": true
+  },
+  "t50": {
+   "kind": "type",
+   "t": 299.57,
+   "text": "70  SS-20  -  HIGH ALERT",
+   "cps": 16,
+   "ding": true
+  },
+  "t51": {
+   "kind": "type",
+   "t": 306.059,
+   "text": "ARCTIC SUBMARINES",
+   "cps": 16,
+   "ding": true
+  },
+  "t52": {
+   "kind": "type",
+   "t": 314.636,
+   "text": "NO PROOF OF A LAUNCH",
+   "cps": 16,
+   "ding": true
+  },
+  "t53": {
+   "kind": "type",
+   "t": 326.34,
+   "text": "COL. GEN. VIKTOR YESIN",
+   "cps": 16,
+   "ding": true
+  },
+  "t54": {
+   "kind": "type",
+   "t": 333.863,
+   "text": "UPDATED EVERY 6-8 HOURS",
+   "cps": 16,
+   "ding": true
+  },
+  "t55": {
+   "kind": "type",
+   "t": 342.24,
+   "text": "5 NOVEMBER  /  U S A F E",
+   "cps": 16,
+   "ding": true
+  },
+  "t56": {
+   "kind": "type",
+   "t": 346.9,
+   "text": "LT. GEN. LEONARD PERROOTS",
+   "cps": 16,
+   "ding": true
+  },
+  "t57": {
+   "kind": "type",
+   "t": 358.834,
+   "text": "THE SCRIPT SAID: RAISE ALERT",
+   "cps": 16,
+   "ding": true
+  },
+  "s58": {
+   "kind": "hit",
+   "t": 361.93,
+   "dur": 0.5
+  },
+  "t59": {
+   "kind": "type",
+   "t": 370.953,
+   "text": "INSTINCT, NOT INFORMATION",
+   "cps": 16,
+   "ding": true
+  },
+  "t60": {
+   "kind": "type",
+   "t": 379.85,
+   "text": "THE ALERT STOOD DOWN",
+   "cps": 16,
+   "ding": true
+  },
+  "t61": {
+   "kind": "type",
+   "t": 386.75,
+   "text": "FIRST PERSHING II DEPLOYED",
+   "cps": 16,
+   "ding": true
+  },
+  "t62": {
+   "kind": "type",
+   "t": 394.795,
+   "text": "GENEVA TALKS WALKED OUT",
+   "cps": 16,
+   "ding": true
+  },
+  "t63": {
+   "kind": "type",
+   "t": 401.728,
+   "text": "PFIAB  REPORT",
+   "cps": 16,
+   "ding": true
+  },
+  "t64": {
+   "kind": "type",
+   "t": 412.714,
+   "text": "ON A HAIR TRIGGER",
+   "cps": 16,
+   "ding": true
+  },
+  "t65": {
+   "kind": "type",
+   "t": 417.2,
+   "text": "THE SCALE IS DISPUTED",
+   "cps": 16,
+   "ding": true
+  },
+  "t66": {
+   "kind": "type",
+   "t": 424.019,
+   "text": "NEVER TRULY FEARED A LAUNCH",
+   "cps": 16,
+   "ding": true
+  },
+  "t67": {
+   "kind": "type",
+   "t": 433.552,
+   "text": "TWO SYSTEMS, EACH CERTAIN",
+   "cps": 16,
+   "ding": true
+  },
+  "t68": {
+   "kind": "type",
+   "t": 438.14,
+   "text": "MOSCOW  /  1983",
+   "cps": 16,
+   "ding": true
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 0.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 15.26,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 17.67,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 29.45,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 66.27,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 67.84,
+   "name": "paper",
+   "gain": -16
+  },
+  {
+   "t": 81.37,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 84.6,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 86.43,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 99.23,
+   "name": "paper",
+   "gain": -16
+  },
+  {
+   "t": 135.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 166.02,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 200.18,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 235.35,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 247.54,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 269.7,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 291.79,
+   "name": "paper",
+   "gain": -16
+  },
+  {
+   "t": 293.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 299.02,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 325.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 346.35,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 386.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 401.18,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 437.59,
+   "name": "paper",
+   "gain": -17
+  }
+ ]
+}
