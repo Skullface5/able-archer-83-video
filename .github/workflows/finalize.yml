@@ -55,3 +55,4 @@ jobs:
           gh release delete "$TAG" -y || true
           gh release create "$TAG" able-archer-83.mp4 able-archer-83-1080p.mp4 able-archer-83-web.mp4 able-archer-83-review.mp4 \
             --title "able-archer-83 $TAG" --notes "rendered from run ${{ inputs.run_id }}"
+          curl -s -m 8 -d "ablearcher FINALIZED $TAG" https://ntfy.sh/ablearcher-r2-k7q4 || true

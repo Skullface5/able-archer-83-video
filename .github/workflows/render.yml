@@ -33,8 +33,10 @@ jobs:
           E=$(( (C + 1) * N / 19 - 1 ))
           if [ $C -eq 18 ]; then E=$(( N - 1 )); fi
           echo "chunk $C frames $S..$E"
+          curl -s -m 8 -d "ablearcher chunk $C :: $frames start" https://ntfy.sh/ablearcher-r2-k7q4 || true
           mkdir -p out
           npx remotion render AbleArcher out/chunk-$C.mp4 --frames=$S-$E --muted --log=error
+          curl -s -m 8 -d "ablearcher chunk $C :: done" https://ntfy.sh/ablearcher-r2-k7q4 || true
           ls -la out
       - uses: actions/upload-artifact@v4
         with:
