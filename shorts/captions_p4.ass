@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.49,Cap,,0,0,0,,{\k26}THE {\k44}STAGE {\k26}WAS {\k26}SET {\k26}AND
+Dialogue: 0,0:00:01.49,0:00:03.32,Cap,,0,0,0,,{\k26}THE {\k70}CALENDAR {\k26}WAS {\k61}ALREADY
+Dialogue: 0,0:00:03.32,0:00:04.36,Cap,,0,0,0,,{\k53}MOVING {\k13}ABLE {\k20}ARCHER {\k17}BEGAN
+Dialogue: 0,0:00:04.36,0:00:04.79,Cap,,0,0,0,,{\k7}ON {\k10}THE {\k20}SECOND {\k7}OF
+Dialogue: 0,0:00:04.79,0:00:05.53,Cap,,0,0,0,,{\k27}NOVEMBER {\k27}NINETEEN {\k20}EIGHTY
+Dialogue: 0,0:00:05.53,0:00:07.72,Cap,,0,0,0,,{\k17}THREE {\k40}FOR {\k40}THE {\k67}FIRST {\k54}DAYS
+Dialogue: 0,0:00:07.72,0:00:09.91,Cap,,0,0,0,,{\k27}IT {\k40}WAS {\k94}ROUTINE {\k29}THEN {\k28}CAME
+Dialogue: 0,0:00:09.91,0:00:11.34,Cap,,0,0,0,,{\k22}THE {\k36}PHASE {\k29}THAT {\k57}MATTERED
+Dialogue: 0,0:00:11.34,0:00:12.66,Cap,,0,0,0,,{\k14}ON {\k21}THE {\k48}SEVENTH {\k21}THE {\k28}GAME
+Dialogue: 0,0:00:12.66,0:00:14.11,Cap,,0,0,0,,{\k35}MOVED {\k14}TO {\k48}NUCLEAR {\k49}RELEASE
+Dialogue: 0,0:00:14.11,0:00:14.90,Cap,,0,0,0,,{\k15}NATO {\k45}HEADQUARTERS {\k19}BEGAN
+Dialogue: 0,0:00:14.90,0:00:15.61,Cap,,0,0,0,,{\k26}SENDING {\k11}THE {\k30}MESSAGES {\k5}A
+Dialogue: 0,0:00:15.61,0:00:16.38,Cap,,0,0,0,,{\k15}REAL {\k11}WAR {\k19}WOULD {\k15}SEND {\k17}ON
+Dialogue: 0,0:00:16.38,0:00:17.90,Cap,,0,0,0,,{\k25}THE {\k51}EIGHTH {\k17}OR {\k42}NINTH {\k17}OF
+Dialogue: 0,0:00:17.90,0:00:19.25,Cap,,0,0,0,,{\k68}NOVEMBER {\k25}THE {\k25}KGB {\k17}IN
+Dialogue: 0,0:00:19.25,0:00:20.77,Cap,,0,0,0,,{\k51}MOSCOW {\k34}SENT {\k17}AN {\k51}URGENT
+Dialogue: 0,0:00:20.77,0:00:22.55,Cap,,0,0,0,,{\k68}TELEGRAM {\k17}TO {\k25}ITS {\k68}STATIONS
+Dialogue: 0,0:00:22.55,0:00:24.13,Cap,,0,0,0,,{\k51}ACROSS {\k51}EUROPE {\k13}IT {\k44}CLAIMED
+Dialogue: 0,0:00:24.13,0:00:25.47,Cap,,0,0,0,,{\k25}THAT {\k51}AMERICAN {\k32}BASES {\k25}WERE
+Dialogue: 0,0:00:25.47,0:00:26.59,Cap,,0,0,0,,{\k13}ON {\k32}ALERT {\k11}IT {\k45}DEMANDED {\k11}TO
+Dialogue: 0,0:00:26.59,0:00:27.55,Cap,,0,0,0,,{\k23}KNOW {\k40}WHETHER {\k6}A {\k28}FIRST
+Dialogue: 0,0:00:27.55,0:00:29.46,Cap,,0,0,0,,{\k34}STRIKE {\k17}WAS {\k34}COMING {\k42}IT {\k63}WAS
+Dialogue: 0,0:00:29.46,0:00:31.86,Cap,,0,0,0,,{\k21}A {\k148}MISTAKE {\k19}THE {\k32}ALERT {\k19}WAS
+Dialogue: 0,0:00:31.86,0:00:32.96,Cap,,0,0,0,,{\k6}A {\k26}GAME {\k18}BUT {\k18}THE {\k42}MESSAGE
+Dialogue: 0,0:00:32.96,0:00:33.97,Cap,,0,0,0,,{\k36}SPREAD {\k18}AND {\k12}IT {\k36}SPREAD
+Dialogue: 0,0:00:33.97,0:00:35.07,Cap,,0,0,0,,{\k24}FAST {\k34}ACROSS {\k17}THE {\k34}SOVIET
+Dialogue: 0,0:00:35.07,0:00:36.12,Cap,,0,0,0,,{\k23}BLOC {\k34}FORCES {\k29}MOVED {\k19}AIR
+Dialogue: 0,0:00:36.12,0:00:37.26,Cap,,0,0,0,,{\k31}UNITS {\k13}IN {\k25}EAST {\k44}GERMANY
+Dialogue: 0,0:00:37.26,0:00:38.39,Cap,,0,0,0,,{\k19}AND {\k38}POLAND {\k25}WERE {\k19}PUT {\k13}ON
+Dialogue: 0,0:00:38.39,0:00:39.34,Cap,,0,0,0,,{\k32}ALERT {\k19}AND {\k44}NUCLEAR
+Dialogue: 0,0:00:39.34,0:00:40.67,Cap,,0,0,0,,{\k50}WARHEADS {\k25}WERE {\k44}READIED {\k13}ON
+Dialogue: 0,0:00:40.67,0:00:42.13,Cap,,0,0,0,,{\k32}THEIR {\k50}AIRCRAFT {\k56}SEVENTY {\k8}S
+Dialogue: 0,0:00:42.13,0:00:43.72,Cap,,0,0,0,,{\k8}S {\k48}TWENTY {\k64}MISSILES {\k40}AIMED
+Dialogue: 0,0:00:43.72,0:00:45.23,Cap,,0,0,0,,{\k16}AT {\k56}WESTERN {\k48}EUROPE {\k32}WENT
+Dialogue: 0,0:00:45.23,0:00:46.65,Cap,,0,0,0,,{\k16}TO {\k32}HIGH {\k40}ALERT {\k14}IN {\k21}THE {\k20}FAR
+Dialogue: 0,0:00:46.65,0:00:48.08,Cap,,0,0,0,,{\k34}NORTH {\k41}SOVIET {\k68}SUBMARINES
+Dialogue: 0,0:00:48.08,0:00:49.24,Cap,,0,0,0,,{\k48}SLIPPED {\k48}BENEATH {\k21}THE
+Dialogue: 0,0:00:49.24,0:00:50.19,Cap,,0,0,0,,{\k41}ARCTIC {\k20}ICE {\k34}WHERE
+Dialogue: 0,0:00:50.19,0:00:51.63,Cap,,0,0,0,,{\k55}AMERICAN {\k34}SONAR {\k34}COULD {\k21}NOT
+Dialogue: 0,0:00:51.63,0:00:52.70,Cap,,0,0,0,,{\k41}FOLLOW {\k27}THEM {\k19}IT {\k19}IS
+Dialogue: 0,0:00:52.70,0:00:54.45,Cap,,0,0,0,,{\k88}IMPORTANT {\k19}TO {\k29}SAY {\k39}WHAT
+Dialogue: 0,0:00:54.45,0:00:56.47,Cap,,0,0,0,,{\k29}THE {\k78}EVIDENCE {\k49}SHOWS {\k46}THERE
+Dialogue: 0,0:00:56.47,0:00:58.13,Cap,,0,0,0,,{\k19}IS {\k18}NO {\k46}PROOF {\k28}THE {\k55}SOVIET
+Dialogue: 0,0:00:58.13,0:00:59.52,Cap,,0,0,0,,{\k46}UNION {\k28}WAS {\k46}ABOUT {\k18}TO
+Dialogue: 0,0:00:59.52,0:01:00.90,Cap,,0,0,0,,{\k55}LAUNCH {\k26}WHAT {\k19}THE {\k38}RECORD
+Dialogue: 0,0:01:00.90,0:01:01.61,Cap,,0,0,0,,{\k26}DOES {\k26}SHOW {\k13}IS {\k6}A
+Dialogue: 0,0:01:01.61,0:01:02.95,Cap,,0,0,0,,{\k64}SUPERPOWER {\k51}BRINGING {\k19}ITS
+Dialogue: 0,0:01:02.95,0:01:03.97,Cap,,0,0,0,,{\k45}NUCLEAR {\k38}FORCES {\k13}TO {\k6}A
+Dialogue: 0,0:01:03.97,0:01:04.81,Cap,,0,0,0,,{\k38}HIGHER {\k32}STATE {\k13}OF
+Dialogue: 0,0:01:04.81,0:01:05.96,Cap,,0,0,0,,{\k58}READINESS {\k45}BECAUSE {\k13}IT
+Dialogue: 0,0:01:05.96,0:01:07.04,Cap,,0,0,0,,{\k51}BELIEVED {\k13}IT {\k32}MIGHT {\k13}BE
+Dialogue: 0,0:01:07.04,0:01:08.26,Cap,,0,0,0,,{\k45}SECONDS {\k26}FROM {\k51}DISASTER
+Dialogue: 0,0:01:08.26,0:01:09.50,Cap,,0,0,0,,{\k37}YEARS {\k37}LATER {\k7}A {\k44}SOVIET
+Dialogue: 0,0:01:09.50,0:01:10.82,Cap,,0,0,0,,{\k51}GENERAL {\k37}NAMED {\k44}VIKTOR
+Dialogue: 0,0:01:10.82,0:01:12.21,Cap,,0,0,0,,{\k37}YESIN {\k66}DESCRIBED {\k37}THOSE
+Dialogue: 0,0:01:12.21,0:01:13.03,Cap,,0,0,0,,{\k29}DAYS {\k12}HE {\k24}SAID {\k18}THE
+Dialogue: 0,0:01:13.03,0:01:14.28,Cap,,0,0,0,,{\k53}STRATEGIC {\k36}ROCKET {\k36}FORCES
+Dialogue: 0,0:01:14.28,0:01:15.41,Cap,,0,0,0,,{\k24}WERE {\k41}UPDATED {\k30}ABOUT {\k18}THE
+Dialogue: 0,0:01:15.41,0:01:16.48,Cap,,0,0,0,,{\k48}EXERCISE {\k30}EVERY {\k18}SIX {\k12}OR
+Dialogue: 0,0:01:16.48,0:01:17.70,Cap,,0,0,0,,{\k30}EIGHT {\k30}HOURS {\k21}AND {\k14}HE {\k28}SAID
+Dialogue: 0,0:01:17.70,0:01:19.09,Cap,,0,0,0,,{\k63}SOMETHING {\k63}REVEALING {\k14}WE
+Dialogue: 0,0:01:19.09,0:01:20.14,Cap,,0,0,0,,{\k28}KNEW {\k28}NATO {\k21}WAS {\k28}ONLY
+Dialogue: 0,0:01:20.14,0:01:21.40,Cap,,0,0,0,,{\k56}TRAINING {\k21}BUT {\k14}WE {\k35}COULD
+Dialogue: 0,0:01:21.40,0:01:22.59,Cap,,0,0,0,,{\k35}NEVER {\k35}FULLY {\k28}RULE {\k21}OUT
+Dialogue: 0,0:01:22.59,0:01:23.98,Cap,,0,0,0,,{\k28}THAT {\k7}A {\k28}REAL {\k42}STRIKE {\k35}MIGHT
+Dialogue: 0,0:01:23.98,0:01:24.33,Cap,,0,0,0,,{\k28}COME

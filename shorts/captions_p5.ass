@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.26,Cap,,0,0,0,,{\k21}AND {\k14}HE {\k28}SAID {\k63}SOMETHING
+Dialogue: 0,0:00:01.26,0:00:02.58,Cap,,0,0,0,,{\k63}REVEALING {\k14}WE {\k28}KNEW {\k28}NATO
+Dialogue: 0,0:00:02.58,0:00:03.98,Cap,,0,0,0,,{\k21}WAS {\k28}ONLY {\k56}TRAINING {\k21}BUT {\k14}WE
+Dialogue: 0,0:00:03.98,0:00:05.31,Cap,,0,0,0,,{\k35}COULD {\k35}NEVER {\k35}FULLY {\k28}RULE
+Dialogue: 0,0:00:05.31,0:00:06.56,Cap,,0,0,0,,{\k21}OUT {\k28}THAT {\k7}A {\k28}REAL {\k42}STRIKE
+Dialogue: 0,0:00:06.56,0:00:07.90,Cap,,0,0,0,,{\k35}MIGHT {\k28}COME {\k14}ON {\k21}THE {\k36}FIFTH
+Dialogue: 0,0:00:07.90,0:00:09.11,Cap,,0,0,0,,{\k14}OF {\k57}NOVEMBER {\k7}A {\k43}SENIOR
+Dialogue: 0,0:00:09.11,0:00:10.54,Cap,,0,0,0,,{\k57}AMERICAN {\k86}INTELLIGENCE
+Dialogue: 0,0:00:10.54,0:00:11.75,Cap,,0,0,0,,{\k50}OFFICER {\k21}GOT {\k50}WORRIED
+Dialogue: 0,0:00:11.75,0:00:12.70,Cap,,0,0,0,,{\k56}LIEUTENANT {\k39}GENERAL
+Dialogue: 0,0:00:12.70,0:00:13.71,Cap,,0,0,0,,{\k39}LEONARD {\k45}PERROOTS {\k17}RAN
+Dialogue: 0,0:00:13.71,0:00:14.72,Cap,,0,0,0,,{\k67}INTELLIGENCE {\k17}FOR {\k17}THE
+Dialogue: 0,0:00:14.72,0:00:15.90,Cap,,0,0,0,,{\k34}UNITED {\k34}STATES {\k17}AIR {\k34}FORCES
+Dialogue: 0,0:00:15.90,0:00:17.26,Cap,,0,0,0,,{\k11}IN {\k34}EUROPE {\k25}HIS {\k66}ANALYSTS
+Dialogue: 0,0:00:17.26,0:00:18.82,Cap,,0,0,0,,{\k49}SHOWED {\k25}HIM {\k33}THAT {\k50}SOVIET
+Dialogue: 0,0:00:18.82,0:00:20.39,Cap,,0,0,0,,{\k41}UNITS {\k33}WERE {\k66}REACTING {\k16}AS
+Dialogue: 0,0:00:20.39,0:00:21.79,Cap,,0,0,0,,{\k17}IF {\k25}THE {\k66}EXERCISE {\k33}WERE
+Dialogue: 0,0:00:21.79,0:00:23.21,Cap,,0,0,0,,{\k33}REAL {\k19}THE {\k38}NORMAL {\k51}RESPONSE
+Dialogue: 0,0:00:23.21,0:00:24.49,Cap,,0,0,0,,{\k32}WOULD {\k13}BE {\k13}TO {\k32}RAISE {\k38}NATO'S
+Dialogue: 0,0:00:24.49,0:00:25.76,Cap,,0,0,0,,{\k32}ALERT {\k13}IN {\k38}RETURN {\k29}THAT {\k15}IS
+Dialogue: 0,0:00:25.76,0:00:27.14,Cap,,0,0,0,,{\k29}WHAT {\k22}THE {\k44}SCRIPT {\k29}SAID {\k15}TO
+Dialogue: 0,0:00:27.14,0:00:29.28,Cap,,0,0,0,,{\k14}DO {\k89}PERROOTS {\k33}DID {\k78}NOTHING
+Dialogue: 0,0:00:29.28,0:00:29.66,Cap,,0,0,0,,{\k5}HE {\k8}HELD {\k6}THE {\k10}ALERT {\k10}WHERE
+Dialogue: 0,0:00:29.66,0:00:30.12,Cap,,0,0,0,,{\k5}IT {\k6}WAS {\k6}AND {\k12}WAITED {\k18}HE
+Dialogue: 0,0:00:30.12,0:00:31.96,Cap,,0,0,0,,{\k46}COULD {\k27}NOT {\k37}HAVE {\k46}KNOWN {\k28}HOW
+Dialogue: 0,0:00:31.96,0:00:33.42,Cap,,0,0,0,,{\k37}MUCH {\k37}THAT {\k73}MATTERED

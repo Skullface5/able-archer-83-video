@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.69,Cap,,0,0,0,,{\k13}HE {\k46}COULD {\k27}NOT {\k37}HAVE {\k46}KNOWN
+Dialogue: 0,0:00:01.69,0:00:03.43,Cap,,0,0,0,,{\k28}HOW {\k37}MUCH {\k37}THAT {\k73}MATTERED
+Dialogue: 0,0:00:03.43,0:00:04.12,Cap,,0,0,0,,{\k29}YEARS {\k29}LATER {\k12}AN
+Dialogue: 0,0:00:04.12,0:00:05.39,Cap,,0,0,0,,{\k75}INVESTIGATION {\k52}CONCLUDED
+Dialogue: 0,0:00:05.39,0:00:06.49,Cap,,0,0,0,,{\k23}THAT {\k12}HE {\k17}HAD {\k29}ACTED {\k17}OUT {\k12}OF
+Dialogue: 0,0:00:06.49,0:00:07.76,Cap,,0,0,0,,{\k46}INSTINCT {\k17}NOT {\k63}INFORMATION
+Dialogue: 0,0:00:07.76,0:00:09.76,Cap,,0,0,0,,{\k63}NOBODY {\k32}HAD {\k42}TOLD {\k32}HIM {\k31}HOW
+Dialogue: 0,0:00:09.76,0:00:12.07,Cap,,0,0,0,,{\k105}FRIGHTENED {\k63}MOSCOW {\k63}REALLY
+Dialogue: 0,0:00:12.07,0:00:13.34,Cap,,0,0,0,,{\k32}WAS {\k15}HE {\k22}HAD {\k29}DONE {\k29}WHAT
+Dialogue: 0,0:00:13.34,0:00:14.81,Cap,,0,0,0,,{\k29}FELT {\k37}RIGHT {\k22}AND {\k15}IT {\k44}WORKED
+Dialogue: 0,0:00:14.81,0:00:15.84,Cap,,0,0,0,,{\k14}ON {\k20}THE {\k55}ELEVENTH {\k14}OF
+Dialogue: 0,0:00:15.84,0:00:17.07,Cap,,0,0,0,,{\k55}NOVEMBER {\k27}ABLE {\k41}ARCHER
+Dialogue: 0,0:00:17.07,0:00:18.45,Cap,,0,0,0,,{\k34}ENDED {\k28}THE {\k76}MESSAGES
+Dialogue: 0,0:00:18.45,0:00:19.86,Cap,,0,0,0,,{\k66}STOPPED {\k19}AND {\k37}ACROSS {\k19}THE
+Dialogue: 0,0:00:19.86,0:00:21.05,Cap,,0,0,0,,{\k38}SOVIET {\k31}UNION {\k19}THE {\k31}ALERT
+Dialogue: 0,0:00:21.05,0:00:22.59,Cap,,0,0,0,,{\k31}STOOD {\k25}DOWN {\k33}THE {\k65}CRISIS
+Dialogue: 0,0:00:22.59,0:00:24.54,Cap,,0,0,0,,{\k54}FADED {\k33}BUT {\k33}THE {\k44}YEAR {\k33}DID
+Dialogue: 0,0:00:24.54,0:00:25.60,Cap,,0,0,0,,{\k33}NOT {\k22}EIGHT {\k17}DAYS {\k22}AFTER {\k13}THE
+Dialogue: 0,0:00:25.60,0:00:26.30,Cap,,0,0,0,,{\k35}EXERCISE {\k13}THE {\k22}FIRST
+Dialogue: 0,0:00:26.30,0:00:27.12,Cap,,0,0,0,,{\k35}PERSHING {\k13}TWO {\k34}MISSILES
+Dialogue: 0,0:00:27.12,0:00:27.98,Cap,,0,0,0,,{\k30}ARRIVED {\k9}IN {\k17}WEST {\k30}GERMANY
+Dialogue: 0,0:00:27.98,0:00:29.75,Cap,,0,0,0,,{\k28}THE {\k56}SOVIET {\k93}DELEGATION
+Dialogue: 0,0:00:29.75,0:00:31.44,Cap,,0,0,0,,{\k56}WALKED {\k28}OUT {\k19}OF {\k28}THE {\k37}ARMS
+Dialogue: 0,0:00:31.44,0:00:33.21,Cap,,0,0,0,,{\k47}TALKS {\k19}IN {\k56}GENEVA {\k28}AND {\k28}DID
+Dialogue: 0,0:00:33.21,0:00:34.71,Cap,,0,0,0,,{\k28}NOT {\k37}COME {\k37}BACK {\k18}THE {\k29}TRUTH
+Dialogue: 0,0:00:34.71,0:00:35.61,Cap,,0,0,0,,{\k23}CAME {\k18}OUT {\k35}SLOWLY {\k14}IN
+Dialogue: 0,0:00:35.61,0:00:37.01,Cap,,0,0,0,,{\k56}NINETEEN {\k42}NINETY {\k7}A {\k35}PANEL
+Dialogue: 0,0:00:37.01,0:00:38.12,Cap,,0,0,0,,{\k14}OF {\k42}SENIOR {\k56}AMERICAN
+Dialogue: 0,0:00:38.12,0:00:39.66,Cap,,0,0,0,,{\k56}ADVISERS {\k49}FINALLY {\k49}STUDIED
+Dialogue: 0,0:00:39.66,0:00:41.05,Cap,,0,0,0,,{\k28}WHAT {\k21}HAD {\k56}HAPPENED {\k34}THEIR
+Dialogue: 0,0:00:41.05,0:00:42.28,Cap,,0,0,0,,{\k48}VERDICT {\k21}WAS {\k34}BLUNT {\k20}THE
+Dialogue: 0,0:00:42.28,0:00:43.44,Cap,,0,0,0,,{\k41}UNITED {\k41}STATES {\k20}HAD {\k14}IN
+Dialogue: 0,0:00:43.44,0:00:44.12,Cap,,0,0,0,,{\k34}THEIR {\k34}WORDS
+Dialogue: 0,0:00:44.12,0:00:45.63,Cap,,0,0,0,,{\k89}INADVERTENTLY {\k41}PLACED {\k21}ITS
+Dialogue: 0,0:00:45.63,0:00:46.92,Cap,,0,0,0,,{\k82}RELATIONSHIP {\k27}WITH {\k20}THE
+Dialogue: 0,0:00:46.92,0:00:48.15,Cap,,0,0,0,,{\k41}SOVIET {\k34}UNION {\k14}ON {\k7}A {\k27}HAIR
+Dialogue: 0,0:00:48.15,0:00:49.51,Cap,,0,0,0,,{\k48}TRIGGER {\k35}THAT {\k53}REPORT
+Dialogue: 0,0:00:49.51,0:00:51.01,Cap,,0,0,0,,{\k53}STAYED {\k53}SECRET {\k44}UNTIL
+Dialogue: 0,0:00:51.01,0:00:52.71,Cap,,0,0,0,,{\k53}TWENTY {\k62}FIFTEEN {\k27}BUT {\k27}NOT
+Dialogue: 0,0:00:52.71,0:00:54.54,Cap,,0,0,0,,{\k46}EVERY {\k82}HISTORIAN {\k55}AGREES
+Dialogue: 0,0:00:54.54,0:00:55.88,Cap,,0,0,0,,{\k27}SOME {\k34}ARGUE {\k20}THE {\k34}PANIC {\k20}HAS
+Dialogue: 0,0:00:55.88,0:00:57.16,Cap,,0,0,0,,{\k27}BEEN {\k74}EXAGGERATED {\k27}THAT
+Dialogue: 0,0:00:57.16,0:00:58.51,Cap,,0,0,0,,{\k27}ABLE {\k40}ARCHER {\k20}WAS {\k47}ROUTINE
+Dialogue: 0,0:00:58.51,0:00:59.72,Cap,,0,0,0,,{\k20}AND {\k27}THAT {\k40}MOSCOW {\k34}NEVER
+Dialogue: 0,0:00:59.72,0:01:01.04,Cap,,0,0,0,,{\k34}TRULY {\k40}FEARED {\k7}A {\k40}LAUNCH {\k11}ON
+Dialogue: 0,0:01:01.04,0:01:02.06,Cap,,0,0,0,,{\k17}THE {\k34}RECORD {\k23}BOTH {\k28}VIEWS
+Dialogue: 0,0:01:02.06,0:01:03.48,Cap,,0,0,0,,{\k40}SURVIVE {\k37}WHAT {\k18}IS {\k28}NOT {\k19}IN
+Dialogue: 0,0:01:03.48,0:01:05.24,Cap,,0,0,0,,{\k65}DISPUTE {\k19}IS {\k28}THE {\k46}SHAPE {\k19}OF
+Dialogue: 0,0:01:05.24,0:01:06.55,Cap,,0,0,0,,{\k28}THE {\k56}DANGER {\k19}THIS {\k14}WAS {\k14}NOT
+Dialogue: 0,0:01:06.55,0:01:07.46,Cap,,0,0,0,,{\k5}A {\k43}COUNTDOWN {\k10}TO {\k5}A {\k29}LAUNCH
+Dialogue: 0,0:01:07.46,0:01:08.79,Cap,,0,0,0,,{\k14}IT {\k21}WAS {\k21}TWO {\k49}SYSTEMS {\k28}EACH
+Dialogue: 0,0:01:08.79,0:01:10.06,Cap,,0,0,0,,{\k49}CERTAIN {\k21}THE {\k35}OTHER {\k21}WAS
+Dialogue: 0,0:01:10.06,0:01:11.46,Cap,,0,0,0,,{\k35}ABOUT {\k14}TO {\k42}STRIKE {\k49}READING
+Dialogue: 0,0:01:11.46,0:01:12.65,Cap,,0,0,0,,{\k35}EVERY {\k49}ROUTINE {\k21}ACT {\k14}AS
+Dialogue: 0,0:01:12.65,0:01:13.66,Cap,,0,0,0,,{\k35}PROOF {\k8}A {\k25}WAR {\k33}GAME
+Dialogue: 0,0:01:13.66,0:01:15.15,Cap,,0,0,0,,{\k66}MISTAKEN {\k25}FOR {\k25}THE {\k33}REAL
+Dialogue: 0,0:01:15.15,0:01:16.20,Cap,,0,0,0,,{\k41}THING {\k6}A {\k25}REAL {\k32}ALERT
+Dialogue: 0,0:01:16.20,0:01:17.50,Cap,,0,0,0,,{\k51}MISTAKEN {\k19}FOR {\k6}A {\k32}BLUFF {\k22}FOR
+Dialogue: 0,0:01:17.50,0:01:18.89,Cap,,0,0,0,,{\k37}EIGHT {\k29}DAYS {\k15}IN {\k58}NOVEMBER
+Dialogue: 0,0:01:18.89,0:01:20.27,Cap,,0,0,0,,{\k58}NINETEEN {\k44}EIGHTY {\k37}THREE
+Dialogue: 0,0:01:20.27,0:01:21.44,Cap,,0,0,0,,{\k22}THE {\k59}SURVIVAL {\k15}OF {\k22}THE
+Dialogue: 0,0:01:21.44,0:01:22.83,Cap,,0,0,0,,{\k36}WORLD {\k44}RESTED {\k15}ON {\k22}MEN {\k22}WHO
+Dialogue: 0,0:01:22.83,0:01:24.00,Cap,,0,0,0,,{\k36}CHOSE {\k51}QUIETLY {\k15}TO {\k15}DO
+Dialogue: 0,0:01:24.00,0:01:24.51,Cap,,0,0,0,,{\k51}NOTHING

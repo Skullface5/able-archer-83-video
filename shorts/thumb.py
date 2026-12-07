@@ -19,6 +19,16 @@ W, H = 1280, 720
 PARTS = {
     1: ("reagan_1983.jpg", ["EVIL EMPIRE.", "STAR WARS.", "A FIRST STRIKE."],
         "THE MOST DANGEROUS YEAR  ·  PART 1"),
+    2: ("gordievsky.jpg", ["WATCH FOR", "THE SIGNS OF", "A FIRST STRIKE."],
+        "THE KGB'S STANDING ORDER  ·  PART 2"),
+    3: ("autumn_forge_v2.jpg", ["100,000 TROOPS.", "A NUCLEAR", "REHEARSAL."],
+        "AUTUMN FORGE  ·  PART 3"),
+    4: ("flash_telegram.jpg", ["AN URGENT", "TELEGRAM", "THAT WAS WRONG."],
+        "THE EIGHT DAYS  ·  PART 4"),
+    5: ("usaaf_note.jpg", ["THE SCRIPT", "SAID RAISE", "THE ALERT."],
+        "THE MAN WHO DID NOTHING  ·  PART 5"),
+    6: ("pfiab_cover.jpg", ["THE VERDICT", "STAYED SECRET", "UNTIL 2015."],
+        "THE HAIR TRIGGER  ·  PART 6"),
 }
 
 CREAM = (239, 230, 210)
@@ -48,6 +58,14 @@ def build(part):
     bg = Image.eval(bg, lambda v: int(v * 0.62))
     gray = bg.convert("L")
     bg = Image.blend(Image.merge("RGB", (gray, gray, gray)), bg, 0.45)
+
+    # landscape / square art centre-cropped to 3:4 so the portrait panel keeps the
+    # same width as the true portraits (a wide print would otherwise eat the text)
+    if src.width / src.height > 0.95:
+        target_ar = 0.75
+        cw = min(src.width, int(src.height * target_ar))
+        x0 = (src.width - cw) // 2
+        src = src.crop((x0, 0, x0 + cw, src.height))
 
     ph = 820
     pw = int(src.width * ph / src.height)

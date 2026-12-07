@@ -21,14 +21,15 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 WORDS = os.path.join(BASE, "words.json")
 
 # Chapter boundaries (seconds) on the 449.15 s film, from sentence_times.json.
-# part -> (cut start, cut duration, cut end)
+# part -> (cut start, cut duration, cut end).  Parts 2+ start at the previous
+# chapter's closing sentence so it opens the short as a spoken recap hook.
 PARTS = {
-    1: (0.00, 81.42, 81.42),     # The Most Dangerous Year
-    2: (79.55, 83.76, 163.31),   # The KGB's Standing Order  (hook: "...cut off its head.")
-    3: (159.30, 102.13, 261.43),  # Autumn Forge             (hook: ch2 close)
-    4: (259.00, 82.84, 341.84),  # The Eight Days           (hook: ch3 close)
-    5: (338.50, 47.75, 386.25),  # The Man Who Did Nothing  (hook: ch4 close)
-    6: (383.50, 65.65, 449.15),  # The Hair Trigger         (hook: ch5 close)
+    1: (0.00, 81.42, 81.42),      # The Most Dangerous Year
+    2: (79.55, 83.76, 163.31),    # The KGB's Standing Order  (hook: "...cut off its head.")
+    3: (159.43, 102.00, 261.43),   # Autumn Forge             (hook: "...the worst possible news.")
+    4: (257.58, 84.26, 341.84),   # The Eight Days           (hook: "...the calendar was already moving.")
+    5: (334.65, 33.42, 368.07),   # The Man Who Did Nothing  (hook: ch4 close) — ends ON the cliffhanger
+    6: (364.64, 84.51, 449.15),   # The Hair Trigger         (hook: "...how much that mattered.")
 }
 
 MAX_CHARS = 24

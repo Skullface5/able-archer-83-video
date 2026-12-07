@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.84,Cap,,0,0,0,,{\k31}AND {\k21}IT {\k41}KEPT {\k92}RETURNING
+Dialogue: 0,0:00:01.84,0:00:03.88,Cap,,0,0,0,,{\k31}THE {\k51}WORST {\k82}POSSIBLE {\k41}NEWS
+Dialogue: 0,0:00:03.88,0:00:04.88,Cap,,0,0,0,,{\k25}INTO {\k25}THIS {\k50}PRESSURE
+Dialogue: 0,0:00:04.88,0:00:06.07,Cap,,0,0,0,,{\k38}COOKER {\k25}CAME {\k19}THE {\k38}AUTUMN
+Dialogue: 0,0:00:06.07,0:00:07.24,Cap,,0,0,0,,{\k56}EXERCISES {\k33}EVERY {\k27}YEAR
+Dialogue: 0,0:00:07.24,0:00:08.50,Cap,,0,0,0,,{\k27}NATO {\k20}RAN {\k7}A {\k40}SERIES {\k13}OF {\k20}WAR
+Dialogue: 0,0:00:08.50,0:00:09.72,Cap,,0,0,0,,{\k33}GAMES {\k40}ACROSS {\k40}EUROPE {\k9}THE
+Dialogue: 0,0:00:09.72,0:00:10.23,Cap,,0,0,0,,{\k24}UMBRELLA {\k9}WAS {\k18}CALLED
+Dialogue: 0,0:00:10.23,0:00:13.04,Cap,,0,0,0,,{\k18}AUTUMN {\k15}FORGE {\k55}IT {\k83}WAS {\k110}HUGE
+Dialogue: 0,0:00:13.04,0:00:14.35,Cap,,0,0,0,,{\k12}IN {\k50}NINETEEN {\k37}EIGHTY {\k31}THREE
+Dialogue: 0,0:00:14.35,0:00:15.16,Cap,,0,0,0,,{\k12}IT {\k50}INVOLVED {\k19}SIX
+Dialogue: 0,0:00:15.16,0:00:16.40,Cap,,0,0,0,,{\k56}EXERCISES {\k19}AND {\k31}ABOUT {\k19}ONE
+Dialogue: 0,0:00:16.40,0:00:17.71,Cap,,0,0,0,,{\k44}HUNDRED {\k50}THOUSAND {\k37}TROOPS
+Dialogue: 0,0:00:17.71,0:00:19.64,Cap,,0,0,0,,{\k73}REFORGER {\k46}ALONE {\k37}FLEW {\k37}MORE
+Dialogue: 0,0:00:19.64,0:00:21.38,Cap,,0,0,0,,{\k37}THAN {\k64}SIXTEEN {\k73}THOUSAND
+Dialogue: 0,0:00:21.38,0:00:23.40,Cap,,0,0,0,,{\k73}AMERICAN {\k74}SOLDIERS {\k55}ACROSS
+Dialogue: 0,0:00:23.40,0:00:24.75,Cap,,0,0,0,,{\k28}THE {\k73}ATLANTIC {\k13}AND {\k21}EVERY
+Dialogue: 0,0:00:24.75,0:00:25.51,Cap,,0,0,0,,{\k25}AUTUMN {\k21}ENDED {\k13}THE {\k17}SAME
+Dialogue: 0,0:00:25.51,0:00:26.14,Cap,,0,0,0,,{\k13}WAY {\k17}WITH {\k13}ONE {\k21}FINAL
+Dialogue: 0,0:00:26.14,0:00:26.91,Cap,,0,0,0,,{\k34}EXERCISE {\k25}CALLED {\k17}ABLE
+Dialogue: 0,0:00:26.91,0:00:28.22,Cap,,0,0,0,,{\k25}ARCHER {\k32}ABLE {\k49}ARCHER {\k24}WAS
+Dialogue: 0,0:00:28.22,0:00:29.56,Cap,,0,0,0,,{\k24}NOT {\k8}A {\k49}BATTLE {\k18}IT {\k27}WAS {\k9}A
+Dialogue: 0,0:00:29.56,0:00:31.25,Cap,,0,0,0,,{\k62}COMMAND {\k35}POST {\k71}EXERCISE
+Dialogue: 0,0:00:31.25,0:00:32.58,Cap,,0,0,0,,{\k27}RUN {\k71}ENTIRELY {\k36}FROM
+Dialogue: 0,0:00:32.58,0:00:34.18,Cap,,0,0,0,,{\k106}HEADQUARTERS {\k36}WITH {\k18}NO
+Dialogue: 0,0:00:34.18,0:00:35.91,Cap,,0,0,0,,{\k71}SOLDIERS {\k18}IN {\k27}THE {\k44}FIELD {\k13}IT
+Dialogue: 0,0:00:35.91,0:00:37.19,Cap,,0,0,0,,{\k60}PRACTISED {\k20}THE {\k47}HARDEST
+Dialogue: 0,0:00:37.19,0:00:38.19,Cap,,0,0,0,,{\k33}THING {\k13}IN {\k54}MILITARY
+Dialogue: 0,0:00:38.19,0:00:38.99,Cap,,0,0,0,,{\k53}PLANNING {\k20}HOW {\k7}A
+Dialogue: 0,0:00:38.99,0:00:40.33,Cap,,0,0,0,,{\k80}CONVENTIONAL {\k20}WAR {\k33}TURNS
+Dialogue: 0,0:00:40.33,0:00:41.47,Cap,,0,0,0,,{\k47}NUCLEAR {\k18}THE {\k49}NINETEEN
+Dialogue: 0,0:00:41.47,0:00:42.58,Cap,,0,0,0,,{\k37}EIGHTY {\k31}THREE {\k43}VERSION
+Dialogue: 0,0:00:42.58,0:00:43.79,Cap,,0,0,0,,{\k37}LOOKED {\k55}DIFFERENT {\k29}THIS
+Dialogue: 0,0:00:43.79,0:00:45.16,Cap,,0,0,0,,{\k29}TIME {\k22}THE {\k87}HEADQUARTERS
+Dialogue: 0,0:00:45.16,0:00:46.47,Cap,,0,0,0,,{\k65}REHEARSED {\k22}THE {\k43}ENTIRE
+Dialogue: 0,0:00:46.47,0:00:47.62,Cap,,0,0,0,,{\k43}LADDER {\k29}FROM {\k43}NORMAL
+Dialogue: 0,0:00:47.62,0:00:48.92,Cap,,0,0,0,,{\k65}READINESS {\k15}UP {\k51}THROUGH
+Dialogue: 0,0:00:48.92,0:00:50.15,Cap,,0,0,0,,{\k36}EVERY {\k36}ALERT {\k36}PHASE {\k14}TO
+Dialogue: 0,0:00:50.15,0:00:51.74,Cap,,0,0,0,,{\k51}GENERAL {\k36}ALERT {\k36}THIS {\k36}TIME
+Dialogue: 0,0:00:51.74,0:00:53.19,Cap,,0,0,0,,{\k36}THEY {\k81}PRACTISED {\k27}NEW
+Dialogue: 0,0:00:53.19,0:00:54.63,Cap,,0,0,0,,{\k90}PROCEDURES {\k27}AND {\k27}NEW
+Dialogue: 0,0:00:54.63,0:00:56.17,Cap,,0,0,0,,{\k63}MESSAGE {\k63}FORMATS {\k27}FOR
+Dialogue: 0,0:00:56.17,0:00:57.62,Cap,,0,0,0,,{\k81}RELEASING {\k63}NUCLEAR
+Dialogue: 0,0:00:57.62,0:00:58.67,Cap,,0,0,0,,{\k63}WEAPONS {\k14}THIS {\k14}TIME {\k14}THEY
+Dialogue: 0,0:00:58.67,0:00:59.38,Cap,,0,0,0,,{\k14}EVEN {\k32}REHEARSED {\k25}NUCLEAR
+Dialogue: 0,0:00:59.38,0:01:00.16,Cap,,0,0,0,,{\k25}WARHEAD {\k28}HANDLING {\k25}TAXIING
+Dialogue: 0,0:01:00.16,0:01:00.87,Cap,,0,0,0,,{\k28}AIRCRAFT {\k11}OUT {\k7}OF {\k25}HANGARS
+Dialogue: 0,0:01:00.87,0:01:01.65,Cap,,0,0,0,,{\k28}CARRYING {\k32}REALISTIC {\k18}DUMMY
+Dialogue: 0,0:01:01.65,0:01:03.91,Cap,,0,0,0,,{\k28}WARHEADS {\k108}MOSCOW {\k90}COULD
+Dialogue: 0,0:01:03.91,0:01:06.14,Cap,,0,0,0,,{\k54}SEE {\k72}SOME {\k36}OF {\k36}IT {\k13}TO {\k13}AN
+Dialogue: 0,0:01:06.14,0:01:07.39,Cap,,0,0,0,,{\k79}INTELLIGENCE {\k46}SERVICE
+Dialogue: 0,0:01:07.39,0:01:08.50,Cap,,0,0,0,,{\k46}ALREADY {\k46}HUNTING {\k20}FOR
+Dialogue: 0,0:01:08.50,0:01:09.75,Cap,,0,0,0,,{\k33}SIGNS {\k13}OF {\k6}A {\k33}FIRST {\k39}STRIKE
+Dialogue: 0,0:01:09.75,0:01:11.06,Cap,,0,0,0,,{\k26}THIS {\k20}WAS {\k20}NOT {\k13}AN {\k53}EXERCISE
+Dialogue: 0,0:01:11.06,0:01:12.49,Cap,,0,0,0,,{\k32}THIS {\k24}WAS {\k24}THE {\k40}COVER {\k24}FOR
+Dialogue: 0,0:01:12.49,0:01:13.29,Cap,,0,0,0,,{\k24}ONE {\k13}TWO {\k26}EVENTS {\k17}THAT
+Dialogue: 0,0:01:13.29,0:01:14.16,Cap,,0,0,0,,{\k26}AUTUMN {\k17}MADE {\k43}EVERYTHING
+Dialogue: 0,0:01:14.16,0:01:15.29,Cap,,0,0,0,,{\k22}WORSE {\k15}ON {\k23}THE {\k38}FIRST {\k15}OF
+Dialogue: 0,0:01:15.29,0:01:16.42,Cap,,0,0,0,,{\k68}SEPTEMBER {\k45}SOVIET
+Dialogue: 0,0:01:16.42,0:01:17.71,Cap,,0,0,0,,{\k60}FIGHTERS {\k30}SHOT {\k30}DOWN {\k8}A
+Dialogue: 0,0:01:17.71,0:01:19.29,Cap,,0,0,0,,{\k45}KOREAN {\k60}AIRLINER {\k30}THAT {\k23}HAD
+Dialogue: 0,0:01:19.29,0:01:20.50,Cap,,0,0,0,,{\k53}STRAYED {\k23}OFF {\k45}COURSE
+Dialogue: 0,0:01:20.50,0:01:22.02,Cap,,0,0,0,,{\k53}KILLING {\k23}TWO {\k53}HUNDRED {\k23}AND
+Dialogue: 0,0:01:22.02,0:01:23.49,Cap,,0,0,0,,{\k38}SIXTY {\k30}NINE {\k45}PEOPLE {\k34}THREE
+Dialogue: 0,0:01:23.49,0:01:24.64,Cap,,0,0,0,,{\k34}WEEKS {\k34}LATER {\k7}A {\k41}SOVIET
+Dialogue: 0,0:01:24.64,0:01:26.06,Cap,,0,0,0,,{\k34}EARLY {\k47}WARNING {\k61}SATELLITE
+Dialogue: 0,0:01:26.06,0:01:27.14,Cap,,0,0,0,,{\k54}REPORTED {\k54}AMERICAN
+Dialogue: 0,0:01:27.14,0:01:28.51,Cap,,0,0,0,,{\k54}MISSILES {\k47}INBOUND {\k7}A {\k28}DUTY
+Dialogue: 0,0:01:28.51,0:01:29.98,Cap,,0,0,0,,{\k49}OFFICER {\k35}NAMED {\k63}STANISLAV
+Dialogue: 0,0:01:29.98,0:01:31.32,Cap,,0,0,0,,{\k42}PETROV {\k49}DECIDED {\k14}IT {\k21}WAS {\k7}A
+Dialogue: 0,0:01:31.32,0:01:32.69,Cap,,0,0,0,,{\k35}FALSE {\k35}ALARM {\k44}MOSCOW {\k22}HAD
+Dialogue: 0,0:01:32.69,0:01:34.02,Cap,,0,0,0,,{\k30}JUST {\k30}BEEN {\k37}SHOWN {\k37}TWICE
+Dialogue: 0,0:01:34.02,0:01:35.20,Cap,,0,0,0,,{\k22}HOW {\k37}CLOSE {\k22}THE {\k37}WORLD
+Dialogue: 0,0:01:35.20,0:01:36.16,Cap,,0,0,0,,{\k37}COULD {\k30}COME {\k7}IT {\k11}DID {\k11}NOT
+Dialogue: 0,0:01:36.16,0:01:37.42,Cap,,0,0,0,,{\k22}BECOME {\k22}CALMER {\k21}IT {\k62}BECAME
+Dialogue: 0,0:01:37.42,0:01:39.11,Cap,,0,0,0,,{\k73}CERTAIN {\k26}THE {\k44}STAGE {\k26}WAS
+Dialogue: 0,0:01:39.11,0:01:40.86,Cap,,0,0,0,,{\k26}SET {\k26}AND {\k26}THE {\k70}CALENDAR {\k26}WAS
+Dialogue: 0,0:01:40.86,0:01:42.00,Cap,,0,0,0,,{\k61}ALREADY {\k53}MOVING

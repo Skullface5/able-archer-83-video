@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.83,Cap,,0,0,0,,{\k31}MOSCOW {\k16}SAW {\k5}A {\k31}WEAPON
+Dialogue: 0,0:00:00.83,0:00:01.66,Cap,,0,0,0,,{\k26}BUILT {\k10}TO {\k16}CUT {\k16}OFF {\k16}ITS
+Dialogue: 0,0:00:01.66,0:00:03.20,Cap,,0,0,0,,{\k21}HEAD {\k20}SO {\k31}THE {\k31}KGB {\k51}BUILT
+Dialogue: 0,0:00:03.20,0:00:04.65,Cap,,0,0,0,,{\k31}ITS {\k31}OWN {\k61}WEAPON {\k9}IT {\k14}WAS
+Dialogue: 0,0:00:04.65,0:00:05.52,Cap,,0,0,0,,{\k27}CALLED {\k18}RYAN {\k17}IN {\k25}MAY
+Dialogue: 0,0:00:05.52,0:00:07.26,Cap,,0,0,0,,{\k67}NINETEEN {\k50}EIGHTY {\k25}ONE {\k33}YURI
+Dialogue: 0,0:00:07.26,0:00:08.76,Cap,,0,0,0,,{\k67}ANDROPOV {\k33}THEN {\k33}HEAD {\k17}OF
+Dialogue: 0,0:00:08.76,0:00:10.59,Cap,,0,0,0,,{\k50}SOVIET {\k100}INTELLIGENCE {\k33}GAVE
+Dialogue: 0,0:00:10.59,0:00:12.01,Cap,,0,0,0,,{\k25}THE {\k42}ORDER {\k25}RYAN {\k19}WAS {\k31}SHORT
+Dialogue: 0,0:00:12.01,0:00:13.19,Cap,,0,0,0,,{\k19}FOR {\k44}RAKETNO {\k56}YADERNOYE
+Dialogue: 0,0:00:13.19,0:00:14.37,Cap,,0,0,0,,{\k56}NAPADENIE {\k31}WHICH {\k31}MEANS
+Dialogue: 0,0:00:14.37,0:00:15.62,Cap,,0,0,0,,{\k44}NUCLEAR {\k44}MISSILE {\k37}ATTACK
+Dialogue: 0,0:00:15.62,0:00:17.27,Cap,,0,0,0,,{\k25}THE {\k41}ORDER {\k33}CAME {\k66}STRAIGHT
+Dialogue: 0,0:00:17.27,0:00:18.50,Cap,,0,0,0,,{\k33}FROM {\k25}THE {\k25}TOP {\k25}AND {\k17}IT
+Dialogue: 0,0:00:18.50,0:00:19.80,Cap,,0,0,0,,{\k41}NEVER {\k58}EXPIRED {\k8}IT {\k12}WAS {\k12}THE
+Dialogue: 0,0:00:19.80,0:00:20.42,Cap,,0,0,0,,{\k27}LARGEST {\k35}PEACETIME
+Dialogue: 0,0:00:20.42,0:00:21.24,Cap,,0,0,0,,{\k47}INTELLIGENCE {\k35}OPERATION
+Dialogue: 0,0:00:21.24,0:00:22.39,Cap,,0,0,0,,{\k8}IN {\k23}SOVIET {\k27}HISTORY {\k57}AGENTS
+Dialogue: 0,0:00:22.39,0:00:24.10,Cap,,0,0,0,,{\k57}AROUND {\k28}THE {\k47}WORLD {\k38}WERE
+Dialogue: 0,0:00:24.10,0:00:25.80,Cap,,0,0,0,,{\k38}TOLD {\k19}TO {\k19}DO {\k28}ONE {\k47}THING {\k19}DO
+Dialogue: 0,0:00:25.80,0:00:27.70,Cap,,0,0,0,,{\k28}NOT {\k38}MISS {\k28}THE {\k57}MOMENT {\k38}WHEN
+Dialogue: 0,0:00:27.70,0:00:29.22,Cap,,0,0,0,,{\k28}THE {\k38}WEST {\k66}DECIDES {\k19}TO
+Dialogue: 0,0:00:29.22,0:00:30.32,Cap,,0,0,0,,{\k47}START {\k28}THE {\k28}WAR {\k6}THE
+Dialogue: 0,0:00:30.32,0:00:30.67,Cap,,0,0,0,,{\k23}INSTRUCTIONS {\k8}WERE
+Dialogue: 0,0:00:30.62,0:00:31.83,Cap,,0,0,0,,{\k13}STRANGE {\k45}WATCH {\k27}HOW {\k36}MANY
+Dialogue: 0,0:00:31.83,0:00:33.09,Cap,,0,0,0,,{\k54}LIGHTS {\k36}STAY {\k18}ON {\k18}IN
+Dialogue: 0,0:00:33.09,0:00:34.97,Cap,,0,0,0,,{\k90}GOVERNMENT {\k81}BUILDINGS {\k18}AT
+Dialogue: 0,0:00:34.97,0:00:36.41,Cap,,0,0,0,,{\k45}NIGHT {\k33}WATCH {\k20}THE {\k33}PRICE {\k13}OF
+Dialogue: 0,0:00:36.41,0:00:37.67,Cap,,0,0,0,,{\k33}BLOOD {\k13}AT {\k33}DONOR {\k46}CENTRES
+Dialogue: 0,0:00:37.67,0:00:38.10,Cap,,0,0,0,,{\k16}WATCH {\k17}WHERE {\k10}THE
+Dialogue: 0,0:00:38.10,0:00:38.66,Cap,,0,0,0,,{\k30}OFFICIALS {\k6}GO {\k10}AND {\k10}HOW
+Dialogue: 0,0:00:38.66,0:00:39.48,Cap,,0,0,0,,{\k13}THEY {\k13}MOVE {\k19}ANY {\k37}CHANGE
+Dialogue: 0,0:00:39.48,0:00:40.78,Cap,,0,0,0,,{\k31}COULD {\k12}BE {\k6}A {\k25}SIGN {\k16}BY {\k40}EARLY
+Dialogue: 0,0:00:40.78,0:00:42.29,Cap,,0,0,0,,{\k63}NINETEEN {\k47}EIGHTY {\k40}THREE
+Dialogue: 0,0:00:42.29,0:00:43.56,Cap,,0,0,0,,{\k24}THE {\k32}HUNT {\k24}HAD {\k47}TURNED
+Dialogue: 0,0:00:43.56,0:00:45.07,Cap,,0,0,0,,{\k63}FEVERISH {\k7}A {\k22}KGB {\k58}TELEGRAM
+Dialogue: 0,0:00:45.07,0:00:46.38,Cap,,0,0,0,,{\k15}TO {\k22}ITS {\k44}LONDON {\k51}STATION
+Dialogue: 0,0:00:46.38,0:00:47.62,Cap,,0,0,0,,{\k44}LISTED {\k36}SEVEN {\k44}URGENT
+Dialogue: 0,0:00:47.62,0:00:49.08,Cap,,0,0,0,,{\k36}TASKS {\k22}AND {\k58}THIRTEEN {\k29}MORE
+Dialogue: 0,0:00:49.08,0:00:49.81,Cap,,0,0,0,,{\k15}TO {\k36}WATCH {\k13}FIND {\k10}THE
+Dialogue: 0,0:00:49.81,0:00:51.74,Cap,,0,0,0,,{\k26}SHELTERS {\k56}FIND {\k42}THE {\k69}BLOOD
+Dialogue: 0,0:00:51.74,0:00:53.09,Cap,,0,0,0,,{\k69}BANKS {\k20}FIND {\k15}THE {\k31}PEOPLE
+Dialogue: 0,0:00:53.09,0:00:54.11,Cap,,0,0,0,,{\k15}WHO {\k25}WOULD {\k20}GIVE {\k15}THE {\k25}ORDER
+Dialogue: 0,0:00:54.11,0:00:55.20,Cap,,0,0,0,,{\k18}ONE {\k18}MAN {\k30}THERE {\k24}KNEW {\k18}THE
+Dialogue: 0,0:00:55.20,0:00:56.80,Cap,,0,0,0,,{\k30}TRUTH {\k37}OLEG {\k93}GORDIEVSKY
+Dialogue: 0,0:00:56.80,0:00:58.29,Cap,,0,0,0,,{\k28}WAS {\k28}THE {\k47}KGB'S {\k28}MAN {\k19}IN
+Dialogue: 0,0:00:58.29,0:00:59.78,Cap,,0,0,0,,{\k56}LONDON {\k28}AND {\k9}A {\k28}SPY {\k28}FOR
+Dialogue: 0,0:00:59.78,0:01:00.89,Cap,,0,0,0,,{\k65}BRITAIN {\k8}HE {\k27}WATCHED {\k12}HIS
+Dialogue: 0,0:01:00.89,0:01:01.62,Cap,,0,0,0,,{\k11}OWN {\k39}COLLEAGUES {\k19}TREAT {\k5}A
+Dialogue: 0,0:01:01.62,0:01:02.47,Cap,,0,0,0,,{\k42}HUMILIATING {\k35}CHECKLIST {\k8}AS
+Dialogue: 0,0:01:02.47,0:01:03.93,Cap,,0,0,0,,{\k23}SACRED {\k18}NO {\k27}ONE {\k44}DARED {\k35}TELL
+Dialogue: 0,0:01:03.93,0:01:05.61,Cap,,0,0,0,,{\k53}MOSCOW {\k26}THE {\k88}INDICATORS
+Dialogue: 0,0:01:05.61,0:01:07.14,Cap,,0,0,0,,{\k35}WERE {\k97}MEANINGLESS {\k21}THE
+Dialogue: 0,0:01:07.14,0:01:08.25,Cap,,0,0,0,,{\k42}RESULT {\k14}HE {\k28}SAID {\k21}WAS {\k7}A
+Dialogue: 0,0:01:08.25,0:01:09.37,Cap,,0,0,0,,{\k42}SPIRAL {\k35}WHERE {\k35}EVERY
+Dialogue: 0,0:01:09.37,0:01:10.41,Cap,,0,0,0,,{\k49}STATION {\k56}REPORTED
+Dialogue: 0,0:01:10.41,0:01:11.80,Cap,,0,0,0,,{\k56}ALARMING {\k28}NEWS {\k14}IT {\k21}DID {\k21}NOT
+Dialogue: 0,0:01:11.80,0:01:13.73,Cap,,0,0,0,,{\k49}BELIEVE {\k41}EVEN {\k31}THE {\k72}MACHINE
+Dialogue: 0,0:01:13.73,0:01:15.03,Cap,,0,0,0,,{\k31}FED {\k31}THE {\k41}FEAR {\k27}SOVIET
+Dialogue: 0,0:01:15.03,0:01:15.65,Cap,,0,0,0,,{\k36}ANALYSTS {\k22}BUILT {\k5}A
+Dialogue: 0,0:01:15.65,0:01:16.31,Cap,,0,0,0,,{\k35}COMPUTER {\k22}MODEL {\k9}TO
+Dialogue: 0,0:01:16.31,0:01:16.98,Cap,,0,0,0,,{\k31}PREDICT {\k35}AMERICAN
+Dialogue: 0,0:01:16.98,0:01:18.18,Cap,,0,0,0,,{\k44}INTENTIONS {\k17}IT {\k59}WEIGHED
+Dialogue: 0,0:01:18.18,0:01:19.88,Cap,,0,0,0,,{\k42}FORTY {\k68}THOUSAND {\k59}FACTORS
+Dialogue: 0,0:01:19.88,0:01:21.72,Cap,,0,0,0,,{\k31}AND {\k21}IT {\k41}KEPT {\k92}RETURNING
+Dialogue: 0,0:01:21.72,0:01:23.76,Cap,,0,0,0,,{\k31}THE {\k51}WORST {\k82}POSSIBLE {\k41}NEWS
