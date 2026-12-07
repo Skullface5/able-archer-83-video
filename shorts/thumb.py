@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Build the 1280x720 thumbnail for an Able Archer 83 short part.
+"""Build the 1080x1920 (9:16) thumbnail for an Able Archer 83 short part.
 
-Layout identical to the Dyatlov shorts: blurred/darkened fill, sharp portrait
-feathered into the fill bleeding off the right edge, dark gradient on the left,
-brand + 3 headline lines + red rule + sub-line on the left.
+Shorts are displayed as vertical tiles, so the thumbnail is vertical too:
+portrait art fills the frame, landscape art (documents, telegrams) sits as an
+archive sheet on a dark blurred ground. Brand line on top, headline block in
+the lower third above a dark gradient; bottom ~190px kept clear of text.
 
-usage: thumb.py [part ...]   (default: 1)
+usage: thumb.py [part ...]   (default: all)
 """
 import os
 import sys
@@ -14,7 +15,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ART = os.path.join(os.path.dirname(os.path.abspath(__file__)), "art")
 BASE = os.path.dirname(os.path.abspath(__file__))
-W, H = 1280, 720
+W, H = 1080, 1920
 
 PARTS = {
     1: ("reagan_1983.jpg", ["EVIL EMPIRE.", "STAR WARS.", "A FIRST STRIKE."],
@@ -33,76 +34,92 @@ PARTS = {
 
 CREAM = (239, 230, 210)
 RED = (196, 42, 46)
-BLACK = (10, 9, 8)
-
+BLACK = (8, 7, 6)
 FONT_DIR = "/usr/share/fonts/TTF"
 
 
 def font(name, size):
-    for cand in (os.path.join(FONT_DIR, name), os.path.join("/usr/share/fonts/truetype/dejavu", name)):
-        if os.path.exists(cand):
-            return ImageFont.truetype(cand, size)
-    raise SystemExit("font not found: " + name)
+    return ImageFont.truetype(os.path.join(FONT_DIR, name), size)
+
+
+def cover(im, w, h):
+    sc = max(w / im.width, h / im.height)
+    im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
+    x = (im.width - w) // 2
+    y = (im.height - h) // 2
+    return im.crop((x, y, x + w, y + h))
+
+
+def fit_width(im, w):
+    return im.resize((w, int(im.height * w / im.width)), Image.LANCZOS)
 
 
 def build(part):
     src_name, lines, sub = PARTS[part]
     src = Image.open(os.path.join(ART, src_name)).convert("RGB")
+    ar = src.width / src.height
 
-    bg = src.copy()
-    sc = max(W / bg.width, H / bg.height)
-    bg = bg.resize((int(bg.width * sc) + 1, int(bg.height * sc) + 1))
-    bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2,
-                  (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
-    bg = bg.filter(ImageFilter.GaussianBlur(22))
-    bg = Image.eval(bg, lambda v: int(v * 0.62))
+    # dark, blurred, desaturated ground
+    k = 0.36 if ar >= 1.0 else 0.58
+    bg = cover(src, W, H).filter(ImageFilter.GaussianBlur(26))
+    bg = Image.eval(bg, lambda v: int(v * k))
     gray = bg.convert("L")
-    bg = Image.blend(Image.merge("RGB", (gray, gray, gray)), bg, 0.45)
+    bg = Image.blend(Image.merge("RGB", (gray, gray, gray)), bg, 0.35)
 
-    # landscape / square art centre-cropped to 3:4 so the portrait panel keeps the
-    # same width as the true portraits (a wide print would otherwise eat the text)
-    if src.width / src.height > 0.95:
-        target_ar = 0.75
-        cw = min(src.width, int(src.height * target_ar))
-        x0 = (src.width - cw) // 2
-        src = src.crop((x0, 0, x0 + cw, src.height))
-
-    ph = 820
-    pw = int(src.width * ph / src.height)
-    fg = src.resize((pw, ph))
-    mask = Image.new("L", (pw, ph), 255)
-    md = ImageDraw.Draw(mask)
-    FEATHER = 90
-    for i in range(FEATHER):
-        md.line([(i, 0), (i, ph)], fill=int(255 * (i / FEATHER) ** 0.9))
     base = bg.copy()
-    base.paste(fg, (W - pw + 34, (H - ph) // 2 + 6), mask)
 
-    grad = Image.new("L", (W, H), 0)
-    gd = ImageDraw.Draw(grad)
-    for i in range(W):
-        gd.line([(i, 0), (i, H)], fill=int(238 * max(0.0, 1 - i / (W * 0.82)) ** 1.15))
-    base = Image.composite(Image.new("RGB", (W, H), (8, 7, 6)), base, grad)
+    if ar >= 1.0:
+        # archive document: full width, upper third, shadow + hairline border
+        fw = 960
+        fg = fit_width(src, fw)
+        fx = (W - fw) // 2
+        fy = 250
+        sh = Image.new("RGBA", (fg.width + 160, fg.height + 160), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(sh)
+        sd.rectangle([80, 80, 80 + fg.width, 80 + fg.height], fill=(0, 0, 0, 165))
+        sh = sh.filter(ImageFilter.GaussianBlur(24))
+        base.paste(Image.new("RGB", sh.size, BLACK), (fx - 80, fy - 80), sh.split()[3])
+        base.paste(fg, (fx, fy))
+        d = ImageDraw.Draw(base)
+        d.rectangle([fx, fy, fx + fg.width - 1, fy + fg.height - 1],
+                    outline=(186, 174, 150), width=2)
+    else:
+        # portrait: fill the frame
+        base.paste(cover(src, W, H), (0, 0))
+
+    # darken top band + heavy bottom gradient for the text block
+    veil = Image.new("L", (W, H), 0)
+    vd = ImageDraw.Draw(veil)
+    for y in range(H):
+        if y < 230:
+            a = int(150 * (1 - y / 230))
+        elif y > 980:
+            a = int(252 * min(1.0, (y - 980) / 480) ** 1.05)
+        else:
+            a = 0
+        vd.line([(0, y), (W, y)], fill=a)
+    base = Image.composite(Image.new("RGB", (W, H), BLACK), base, veil)
 
     d = ImageDraw.Draw(base)
-    brand = font("DejaVuSansMono-BoldOblique.ttf", 30)
-    big = font("DejaVuSansMono-Bold.ttf", 64)
-    small = font("DejaVuSansMono-Bold.ttf", 26)
+    brand = font("DejaVuSansMono-BoldOblique.ttf", 40)
+    big = font("DejaVuSansMono-Bold.ttf", 88)
+    small = font("DejaVuSansMono-Bold.ttf", 33)
 
-    d.text((64, 54), "ABLE ARCHER 83  ·  1983", font=brand, fill=RED,
-           stroke_width=3, stroke_fill=BLACK)
+    d.text((72, 76), "ABLE ARCHER 83  ·  1983", font=brand, fill=RED,
+           stroke_width=4, stroke_fill=BLACK)
     for k, line in enumerate(lines):
-        d.text((58, 150 + k * 96), line, font=big, fill=CREAM,
-               stroke_width=4, stroke_fill=BLACK)
-    d.line([(64, 470), (520, 470)], fill=RED, width=6)
-    d.text((64, 500), sub, font=small, fill=(214, 204, 182), stroke_width=3, stroke_fill=BLACK)
+        d.text((64, 1286 + k * 106), line, font=big, fill=CREAM,
+               stroke_width=5, stroke_fill=BLACK)
+    d.line([(68, 1640), (700, 1640)], fill=RED, width=8)
+    d.text((68, 1684), sub, font=small, fill=(214, 204, 182),
+           stroke_width=4, stroke_fill=BLACK)
 
     out = os.path.join(BASE, "part%d_thumb.jpg" % part)
-    base.save(out, quality=90)
+    base.save(out, quality=92)
     print("wrote", out, base.size)
 
 
 if __name__ == "__main__":
-    parts = [int(a) for a in sys.argv[1:]] or [1]
+    parts = [int(a) for a in sys.argv[1:]] or sorted(PARTS)
     for p in parts:
         build(p)
