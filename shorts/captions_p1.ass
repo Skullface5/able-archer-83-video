@@ -1,0 +1,75 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans Mono,62,&H00D2E6EF,&H00554F45,&H00151210,&H78000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.46,Cap,,0,0,0,,{\k15}IN {\k58}NOVEMBER {\k15}OF {\k58}NINETEEN
+Dialogue: 0,0:00:01.46,0:00:02.70,Cap,,0,0,0,,{\k44}EIGHTY {\k36}THREE {\k44}ACROSS
+Dialogue: 0,0:00:02.70,0:00:04.16,Cap,,0,0,0,,{\k44}EUROPE {\k29}NATO {\k66}REHEARSED {\k7}A
+Dialogue: 0,0:00:04.16,0:00:05.70,Cap,,0,0,0,,{\k51}NUCLEAR {\k22}WAR {\k22}SIX {\k59}THOUSAND
+Dialogue: 0,0:00:05.70,0:00:07.09,Cap,,0,0,0,,{\k73}KILOMETRES {\k15}TO {\k22}THE {\k29}EAST
+Dialogue: 0,0:00:07.09,0:00:08.55,Cap,,0,0,0,,{\k15}IN {\k44}MOSCOW {\k22}MEN {\k29}WITH {\k37}THEIR
+Dialogue: 0,0:00:08.55,0:00:10.09,Cap,,0,0,0,,{\k51}FINGERS {\k15}ON {\k29}REAL {\k59}WARHEADS
+Dialogue: 0,0:00:10.09,0:00:11.48,Cap,,0,0,0,,{\k37}COULD {\k22}NOT {\k15}BE {\k29}SURE {\k15}IT {\k22}WAS
+Dialogue: 0,0:00:11.48,0:00:12.65,Cap,,0,0,0,,{\k29}ONLY {\k7}A {\k66}REHEARSAL {\k14}TO
+Dialogue: 0,0:00:12.65,0:00:13.85,Cap,,0,0,0,,{\k70}UNDERSTAND {\k21}HOW {\k7}A {\k21}WAR
+Dialogue: 0,0:00:13.85,0:00:15.26,Cap,,0,0,0,,{\k28}GAME {\k42}NEARLY {\k42}BECAME {\k7}A {\k21}WAR
+Dialogue: 0,0:00:15.26,0:00:16.38,Cap,,0,0,0,,{\k14}WE {\k28}HAVE {\k14}TO {\k14}GO {\k28}BACK {\k14}TO
+Dialogue: 0,0:00:16.38,0:00:17.72,Cap,,0,0,0,,{\k21}THE {\k35}START {\k14}OF {\k21}THE {\k42}DECADE
+Dialogue: 0,0:00:17.72,0:00:18.87,Cap,,0,0,0,,{\k38}RONALD {\k38}REAGAN {\k38}BECAME
+Dialogue: 0,0:00:18.87,0:00:20.14,Cap,,0,0,0,,{\k57}PRESIDENT {\k13}OF {\k19}THE {\k38}UNITED
+Dialogue: 0,0:00:20.14,0:00:21.17,Cap,,0,0,0,,{\k38}STATES {\k13}IN {\k51}NINETEEN
+Dialogue: 0,0:00:21.17,0:00:22.46,Cap,,0,0,0,,{\k38}EIGHTY {\k19}ONE {\k14}HE {\k57}BELIEVED
+Dialogue: 0,0:00:22.46,0:00:23.82,Cap,,0,0,0,,{\k21}THE {\k43}SOVIET {\k36}UNION {\k21}WAS {\k14}AN
+Dialogue: 0,0:00:23.82,0:00:25.17,Cap,,0,0,0,,{\k36}ENEMY {\k14}TO {\k14}BE {\k71}CONFRONTED
+Dialogue: 0,0:00:25.17,0:00:26.55,Cap,,0,0,0,,{\k21}NOT {\k50}MANAGED {\k7}D {\k37}TENTE {\k22}THE
+Dialogue: 0,0:00:26.55,0:00:27.73,Cap,,0,0,0,,{\k52}FRAGILE {\k29}THAW {\k15}OF {\k22}THE
+Dialogue: 0,0:00:27.73,0:00:29.20,Cap,,0,0,0,,{\k59}NINETEEN {\k66}SEVENTIES {\k22}WAS
+Dialogue: 0,0:00:29.20,0:00:30.70,Cap,,0,0,0,,{\k30}OVER {\k42}LEONID {\k57}BREZHNEV {\k21}WHO
+Dialogue: 0,0:00:30.70,0:00:32.12,Cap,,0,0,0,,{\k21}HAD {\k21}LED {\k21}THE {\k42}SOVIET {\k35}UNION
+Dialogue: 0,0:00:32.12,0:00:33.39,Cap,,0,0,0,,{\k49}THROUGH {\k28}THAT {\k28}THAW {\k21}WAS
+Dialogue: 0,0:00:33.39,0:00:34.41,Cap,,0,0,0,,{\k28}GONE {\k25}THE {\k25}MEN {\k25}WHO
+Dialogue: 0,0:00:34.41,0:00:35.88,Cap,,0,0,0,,{\k66}REPLACED {\k25}HIM {\k33}WERE {\k25}OLD
+Dialogue: 0,0:00:35.88,0:00:36.87,Cap,,0,0,0,,{\k25}ILL {\k25}AND {\k49}DEEPLY
+Dialogue: 0,0:00:36.87,0:00:38.46,Cap,,0,0,0,,{\k82}SUSPICIOUS {\k14}ON {\k21}THE {\k42}EIGHTH
+Dialogue: 0,0:00:38.46,0:00:39.93,Cap,,0,0,0,,{\k14}OF {\k35}MARCH {\k56}NINETEEN {\k42}EIGHTY
+Dialogue: 0,0:00:39.93,0:00:41.33,Cap,,0,0,0,,{\k35}THREE {\k42}REAGAN {\k42}CALLED {\k21}THE
+Dialogue: 0,0:00:41.33,0:00:42.52,Cap,,0,0,0,,{\k42}SOVIET {\k35}UNION {\k14}AN {\k28}EVIL
+Dialogue: 0,0:00:42.52,0:00:43.92,Cap,,0,0,0,,{\k42}EMPIRE {\k21}THE {\k35}FOCUS {\k14}OF {\k28}EVIL
+Dialogue: 0,0:00:43.92,0:00:45.24,Cap,,0,0,0,,{\k14}IN {\k21}THE {\k42}MODERN {\k35}WORLD {\k20}TWO
+Dialogue: 0,0:00:45.24,0:00:46.68,Cap,,0,0,0,,{\k34}WEEKS {\k34}LATER {\k14}HE {\k62}ANNOUNCED
+Dialogue: 0,0:00:46.68,0:00:47.98,Cap,,0,0,0,,{\k7}A {\k27}PLAN {\k14}TO {\k34}BUILD {\k7}A {\k41}SHIELD
+Dialogue: 0,0:00:47.98,0:00:49.08,Cap,,0,0,0,,{\k14}IN {\k34}SPACE {\k27}THAT {\k34}COULD
+Dialogue: 0,0:00:49.08,0:00:50.17,Cap,,0,0,0,,{\k34}SHOOT {\k27}DOWN {\k48}NUCLEAR
+Dialogue: 0,0:00:50.17,0:00:51.28,Cap,,0,0,0,,{\k55}MISSILES {\k21}THE {\k35}PRESS
+Dialogue: 0,0:00:51.28,0:00:52.58,Cap,,0,0,0,,{\k42}CALLED {\k14}IT {\k28}STAR {\k28}WARS {\k17}TO
+Dialogue: 0,0:00:52.58,0:00:54.02,Cap,,0,0,0,,{\k85}WASHINGTON {\k34}THIS {\k25}WAS
+Dialogue: 0,0:00:54.02,0:00:55.55,Cap,,0,0,0,,{\k68}STRENGTH {\k17}TO {\k51}MOSCOW {\k17}IT
+Dialogue: 0,0:00:55.55,0:00:57.07,Cap,,0,0,0,,{\k25}WAS {\k9}A {\k51}THREAT {\k25}AND {\k9}A {\k34}VERY
+Dialogue: 0,0:00:57.07,0:00:58.61,Cap,,0,0,0,,{\k68}SPECIFIC {\k25}ONE {\k14}IF {\k48}AMERICA
+Dialogue: 0,0:00:58.61,0:01:00.05,Cap,,0,0,0,,{\k34}COULD {\k41}SHIELD {\k41}ITSELF {\k27}FROM
+Dialogue: 0,0:01:00.05,0:01:01.48,Cap,,0,0,0,,{\k41}SOVIET {\k55}MISSILES {\k14}IT {\k34}MIGHT
+Dialogue: 0,0:01:01.48,0:01:02.98,Cap,,0,0,0,,{\k27}STOP {\k48}FEARING {\k75}RETALIATION
+Dialogue: 0,0:01:02.98,0:01:03.91,Cap,,0,0,0,,{\k20}AND {\k13}IF {\k13}IT {\k47}STOPPED
+Dialogue: 0,0:01:03.91,0:01:05.25,Cap,,0,0,0,,{\k47}FEARING {\k73}RETALIATION {\k13}IT
+Dialogue: 0,0:01:05.25,0:01:06.68,Cap,,0,0,0,,{\k33}MIGHT {\k40}STRIKE {\k33}FIRST {\k36}THAT
+Dialogue: 0,0:01:06.68,0:01:08.18,Cap,,0,0,0,,{\k36}FEAR {\k27}HAD {\k9}A {\k45}SHAPE {\k34}SINCE
+Dialogue: 0,0:01:08.18,0:01:09.48,Cap,,0,0,0,,{\k55}NINETEEN {\k48}SEVENTY {\k27}NINE
+Dialogue: 0,0:01:09.48,0:01:10.78,Cap,,0,0,0,,{\k27}NATO {\k20}HAD {\k48}PLANNED {\k14}TO {\k20}PUT
+Dialogue: 0,0:01:10.78,0:01:11.94,Cap,,0,0,0,,{\k7}A {\k21}NEW {\k48}MISSILE {\k14}IN {\k27}WEST
+Dialogue: 0,0:01:11.94,0:01:13.37,Cap,,0,0,0,,{\k48}GERMANY {\k20}THE {\k55}PERSHING {\k20}TWO
+Dialogue: 0,0:01:13.37,0:01:14.53,Cap,,0,0,0,,{\k14}IT {\k20}WAS {\k41}MOBILE {\k27}HARD {\k14}TO
+Dialogue: 0,0:01:14.53,0:01:15.62,Cap,,0,0,0,,{\k27}FIND {\k20}AND {\k27}FAST {\k34}FROM
+Dialogue: 0,0:01:15.62,0:01:17.07,Cap,,0,0,0,,{\k51}LAUNCH {\k17}TO {\k51}TARGET {\k26}THE
+Dialogue: 0,0:01:17.07,0:01:18.70,Cap,,0,0,0,,{\k51}FLIGHT {\k34}TIME {\k26}WAS {\k34}FOUR {\k17}TO
+Dialogue: 0,0:01:18.70,0:01:20.07,Cap,,0,0,0,,{\k26}SIX {\k60}MINUTES {\k31}MOSCOW {\k16}SAW {\k5}A
+Dialogue: 0,0:01:20.07,0:01:21.06,Cap,,0,0,0,,{\k31}WEAPON {\k26}BUILT {\k10}TO {\k16}CUT {\k16}OFF
+Dialogue: 0,0:01:21.06,0:01:21.42,Cap,,0,0,0,,{\k16}ITS {\k21}HEAD
